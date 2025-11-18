@@ -1,0 +1,12 @@
+{
+  "model_type": "RandomForestClassifier",
+  "n_estimators": 100,
+  "features": [
+    "age",
+    "income",
+    "credit_score"
+  ],
+  "accuracy": 0.86,
+  "training_samples": 800,
+  "test_samples": 200
+}

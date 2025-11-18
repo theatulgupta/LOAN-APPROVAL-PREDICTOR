@@ -1,0 +1,29 @@
+{
+  "samples": [
+    {
+      "age": 35,
+      "income": 75000,
+      "credit_score": 650
+    },
+    {
+      "age": 25,
+      "income": 35000,
+      "credit_score": 450
+    },
+    {
+      "age": 45,
+      "income": 95000,
+      "credit_score": 720
+    },
+    {
+      "age": 30,
+      "income": 55000,
+      "credit_score": 580
+    },
+    {
+      "age": 28,
+      "income": 42000,
+      "credit_score": 520
+    }
+  ]
+}
